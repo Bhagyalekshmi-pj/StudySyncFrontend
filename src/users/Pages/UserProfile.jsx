@@ -75,7 +75,7 @@ const UserProfile = () => {
 
 
           <div className='bg-gray-200 rounded-lg p-6  mt-6 '>
-            <h1 className='text-xl font-semibold text-center'>Account</h1>
+            <h1 className='text-xl font-semibold text-center'>Accounts</h1>
             <input type='password' placeholder='Current password...' onChange={(e) => setPasswordData({ ...passwordData, currentPassword: e.target.value })} className='bg-white p-2 rounded w-full mt-2' />
             <input type='password' placeholder='New password...' onChange={(e) => setPasswordData({ ...passwordData, newPassword: e.target.value })} className='bg-white p-2 rounded w-full mt-2' />
 

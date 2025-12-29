@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+#ctaSection {
+    background-color: rgba(32, 2, 2, 0.404);
+}
+
+#signIn {
+    background-image: url("https://img.freepik.com/premium-photo/white-wall-empty-room-with-plants-floor-3d-rendering-minimalist-style_7419-283.jpg?w=2000");
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+
+}
+
+#achievements{
+    background-color: rgba(35, 3, 3, 0.233);
+}
+
+
+#chats{
+    background-color: rgba(56, 4, 4, 0.466);
+}
+
+#admincontent{
+    background-color:  rgba(35, 3, 3, 0.233);
+}
+
